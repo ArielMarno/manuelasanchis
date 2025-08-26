@@ -21,7 +21,7 @@ const Proyects = () => {
                 </div>
             </div>
             <div className="proyect">
-                <a href="https://www.behance.net/gallery/219974839/Muebles-44"><img src={arrowr} alt="flecha" /></a>
+                <a href="https://www.behance.net/gallery/224357047/Ecommerce-Muebles-44-(Empretienda-MercadoLibre)"><img src={arrowr} alt="flecha" /></a>
                 <div className='proyect-content'>
                     <h3>Muebles 44</h3>
                     <p>Branding</p>
