@@ -24,10 +24,10 @@ const Footer = () => {
             <div className='socials'>
                 <h4>Manuela S.</h4>
                 <a href="https://www.behance.net/manuelasanchis"><img src={be} alt="Behance" />BEHANCE</a>
-                <a href="https://www.instagram.com/sunflower_agencia/"><img src={ig} alt="Instagram" />INSTAGRAM</a>
-                <a href="https://wa.me/message/TKNQWPNUUGLLJ1"><img src={wsp} alt="Whatsapp" />WHATSAPP</a>
+                <a href="https://www.instagram.com/manunair.design/"><img src={ig} alt="Instagram" />INSTAGRAM</a>
+                <a href="http://wa.me/2246558042"><img src={wsp} alt="Whatsapp" />WHATSAPP</a>
                 <a href="https://www.linkedin.com/in/manuela-sanchis/"><img src={lkn} alt="LinkedIn" />LINKEDIN</a>
-                <a href="mailto: manuelanair.s@outlook.com"><img src={email} alt="Email" />EMAIL</a>
+                <a href="mailto: manunair.design@gmail.com"><img src={email} alt="Email" />EMAIL</a>
             </div>
 
             <div className='sections'>
