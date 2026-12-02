@@ -23,8 +23,8 @@ const About = () => {
                 Siempre enfoco mi trabajo en ofrecer soluciones prácticas y efectivas que se adapten a las necesidades de mis clientes.</p>
                 <div className='about-me_socials'>
                     <a href="https://www.behance.net/manuelasanchis"><img src={be} alt="Behance" /></a>
-                    <a href="https://www.instagram.com/sunflower_agencia/"><img src={ig} alt="Instagram" /></a>
-                    <a href="https://wa.me/message/TKNQWPNUUGLLJ1"><img src={wsp} alt="Whatsapp" /></a>
+                    <a href="https://www.instagram.com/manunair.design/"><img src={ig} alt="Instagram" /></a>
+                    <a href="http://wa.me/2246558042"><img src={wsp} alt="Whatsapp" /></a>
                     <a href="https://www.linkedin.com/in/manuela-sanchis/"><img src={lkn} alt="LinkedIn" /></a>
                 </div>
             </div>
